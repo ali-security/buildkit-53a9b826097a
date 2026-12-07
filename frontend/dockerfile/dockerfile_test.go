@@ -10346,7 +10346,7 @@ func (f *clientFrontend) DFCmdArgs(ctx, dockerfile string) (string, string) {
 }
 
 func (f *clientFrontend) RequiresBuildctl(t *testing.T) {
-	t.Skip()
+	t.Skip("test drives buildctl directly; skipped for the client frontend, which does not use buildctl")
 }
 
 type gatewayFrontend struct {
